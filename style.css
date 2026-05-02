@@ -1,0 +1,557 @@
+/* --- Basic Setup --- */
+body {
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f8fa;
+  color: #2c3e50;
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* --- Section-er Common Style --- */
+section {
+  padding: 60px 0;
+}
+
+.section-bg {
+  background-color: #ffffff;
+  border-top: 1px solid #eee;
+  border-bottom: 1px solid #eee;
+}
+
+/* --- Navigation Bar --- */
+#navbar {
+  background-color: #ffffff;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  padding: 10px 0;
+}
+
+#navbar .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#navbar-logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #2980b9;
+  text-decoration: none;
+}
+
+#nav-links a {
+  color: #555;
+  text-decoration: none;
+  padding: 8px 12px;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  border-bottom: 2px solid transparent;
+}
+
+#nav-links a:hover {
+  color: #2980b9;
+  border-bottom: 2px solid #2980b9;
+}
+
+/* Hamburger Menu (Initially hidden on desktop) */
+#hamburger-menu {
+  display: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 10px;
+  z-index: 110;
+}
+
+#hamburger-menu span {
+  display: block;
+  width: 25px;
+  height: 3px;
+  background-color: #2c3e50;
+  margin: 5px 0;
+  transition: all 0.3s ease;
+}
+
+/* --- Home Section --- */
+#home {
+  text-align: center;
+  min-height: 70vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#home h1 {
+  font-size: 52px;
+  color: #2c3e50;
+  font-weight: 700;
+}
+
+#home .subtitle {
+  font-size: 28px;
+  color: #2980b9;
+  margin-bottom: 20px;
+}
+
+#home p {
+  font-size: 18px;
+  max-width: 600px;
+  margin: 20px auto;
+}
+
+/* Button- Style */
+.cta-button {
+  background: linear-gradient(45deg, #3498db, #2980b9);
+  color: white;
+  padding: 14px 28px;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+  display: inline-block;
+  margin: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  border: none;
+}
+
+.cta-button:hover {
+  background: linear-gradient(45deg, #2980b9, #3498db);
+  transform: translateY(-3px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.cta-button-secondary {
+  background: #e2e8f0;
+  color: #333;
+}
+
+.cta-button-secondary:hover {
+  background: #cbd5e1;
+  transform: translateY(-3px);
+}
+
+/* Social Link- Style (LinkedIn, GitHub) */
+.social-links {
+  margin-top: 30px;
+}
+
+.social-links a {
+  font-size: 32px;
+  font-weight: bold;
+  color: #555;
+  text-decoration: none;
+  margin: 0 15px;
+  transition: all 0.3s ease;
+}
+
+.social-links a:hover {
+  color: #2980b9;
+  transform: translateY(-3px); /* Icon-gulo-o ektu upore uthbe */
+}
+
+/* --- Shob Section-er Header (Title) Style --- */
+.section-header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.section-header h2 {
+  font-size: 36px;
+  color: #2c3e50;
+  font-weight: 700;
+}
+
+.section-header p {
+  font-size: 18px;
+  color: #555;
+}
+
+.section-header .divider {
+  width: 100px;
+  height: 4px;
+  background: linear-gradient(to right, #3498db, #2980b9);
+  margin: 10px auto 0;
+  border-radius: 2px;
+}
+
+/* --- About Me Section --- */
+#about p {
+  max-width: 800px;
+  margin: 15px auto;
+  font-size: 18px;
+  text-align: center;
+}
+
+/* --- Skills Section --- */
+.skills-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.skill-category {
+  background-color: #ffffff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 24px;
+  width: 260px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  transition: all 0.3s ease;
+  /* Add flex properties for better alignment */
+  display: flex;
+  flex-direction: column;
+}
+
+.skill-category:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+.skill-category h3 {
+  color: #2980b9;
+  margin-top: 0;
+  margin-bottom: 15px;
+}
+
+/* Skill "Tag"  style */
+.skill-category span {
+  display: inline-block;
+  background-color: #eaf5ff;
+  color: #2980b9;
+  padding: 8px 12px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 500;
+  margin: 5px;
+  border: 1px solid #bce0ff;
+}
+
+/* --- Projects Section --- */
+.grid-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.card {
+  background-color: #ffffff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  /* Use flex-basis for better responsive control */
+  flex-basis: 48%;
+  min-width: 300px;
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+.card-content {
+  padding: 24px;
+  flex-grow: 1;
+}
+
+.card-content h3 {
+  margin-top: 0;
+  color: #2980b9;
+}
+
+.card-content ul {
+  padding-left: 20px;
+  margin-top: 10px;
+}
+
+.card-tags {
+  margin-top: 15px;
+}
+
+.card-tags span {
+  display: inline-block;
+  background-color: #e2e8f0;
+  color: #555;
+  padding: 5px 10px;
+  border-radius: 15px;
+  font-size: 12px;
+  margin: 5px 5px 5px 0;
+}
+
+.card-footer {
+  padding: 20px 24px;
+  background-color: #f9f9f9;
+  border-top: 1px solid #eee;
+  text-align: right;
+}
+
+.card-footer a {
+  color: #2980b9;
+  font-weight: bold;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+.card-footer a:hover {
+  padding-right: 5px;
+}
+
+/* --- Education & Certifications Section --- */
+.education-certification-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.education-column {
+  flex: 1;
+  min-width: 300px;
+}
+
+.certification-column {
+  flex: 1;
+  min-width: 300px;
+}
+
+/* Education Timeline Style */
+.education-timeline {
+  position: relative;
+}
+
+.timeline-item {
+  position: relative;
+  padding-left: 30px;
+  margin-bottom: 20px;
+  border-left: 3px solid #2980b9;
+}
+
+.timeline-item::before {
+  content: "";
+  position: absolute;
+  left: -10px;
+  top: 5px;
+  width: 16px;
+  height: 16px;
+  background-color: #2980b9;
+  border: 3px solid #f4f8fa;
+  border-radius: 50%;
+}
+
+.timeline-item h4 {
+  margin: 0 0 5px 0;
+  font-size: 18px;
+  color: #333;
+}
+.timeline-item .institution {
+  font-weight: bold;
+  color: #555;
+}
+.timeline-item .date {
+  font-size: 14px;
+  color: #777;
+}
+
+.timeline-item .institution a {
+  color: #2980b9;
+  text-decoration: none;
+}
+
+.timeline-item .institution a:hover {
+  text-decoration: underline;
+}
+
+.key-courses-title {
+  font-size: 24px;
+  color: #2980b9;
+  margin-top: 40px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+.timeline-item-course {
+  background-color: #ffffff;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  border: 1px solid #eee;
+}
+.timeline-item-course h4 {
+  margin: 0;
+  color: #333;
+}
+.timeline-item-course p {
+  margin: 0;
+  font-size: 14px;
+  color: #555;
+}
+
+/* Certification */
+.certifications-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.card-certification {
+  width: 100%;
+  margin-bottom: 0;
+}
+.card-certification h4 {
+  font-size: 16px;
+  color: #2980b9;
+  margin-top: 0;
+}
+
+.card-certification .institution a {
+  color: #2980b9;
+  text-decoration: none;
+}
+.card-certification .institution a:hover {
+  text-decoration: underline;
+}
+
+/* --- Contact Section --- */
+#contact {
+  text-align: center;
+}
+
+#contact p {
+  max-width: 600px;
+  margin: 20px auto;
+  font-size: 18px;
+}
+
+.contact-details {
+  margin-bottom: 30px;
+  font-size: 18px;
+}
+.contact-details p {
+  margin: 5px auto;
+}
+.contact-details a {
+  color: #2980b9;
+  text-decoration: none;
+}
+.contact-details a:hover {
+  text-decoration: underline;
+}
+
+/* --- Footer --- */
+footer {
+  background-color: #2c3e50;
+  color: #bdc3c7;
+  padding: 30px 0;
+  margin-top: 40px;
+}
+footer p {
+  margin: 5px 0;
+  font-size: 14px;
+}
+
+/*
+ * RESPONSIVE DESIGN (for Mobile-)
+
+*/
+@media (max-width: 768px) {
+  #navbar .container {
+    /* Change flex-direction to row to keep logo and hamburger side-by-side */
+    flex-direction: row;
+    flex-wrap: wrap; /* Allow wrapping if needed */
+  }
+
+  /* Show the hamburger menu */
+  #hamburger-menu {
+    display: block;
+  }
+
+  /* --- Mobile Navigation Links --- */
+  #nav-links {
+    /* Hide by default */
+    display: none;
+
+    /* Full width when shown */
+    width: 100%;
+    background-color: #ffffff;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+
+    /* Stacking vertically */
+    flex-direction: column;
+    text-align: center;
+
+    /* Order 1 so it appears below the logo/hamburger row */
+    order: 1;
+    margin-top: 10px;
+  }
+
+  /* This class is added by JS to show the menu */
+  #nav-links.active {
+    display: flex; /* Show the menu */
+  }
+
+  #nav-links a {
+    display: block;
+    padding: 15px 0;
+    border-bottom: 1px solid #eee;
+  }
+
+  #nav-links a:last-child {
+    border-bottom: none;
+  }
+
+  #nav-links a:hover {
+    background-color: #f9f9f9;
+    border-bottom-color: #eee; /* Keep border color consistent on hover */
+  }
+
+  /* --- Hamburger "X" animation --- */
+  #hamburger-menu.open span:nth-child(1) {
+    transform: rotate(45deg) translate(5px, 5px);
+  }
+  #hamburger-menu.open span:nth-child(2) {
+    opacity: 0;
+  }
+  #hamburger-menu.open span:nth-child(3) {
+    transform: rotate(-45deg) translate(7px, -6px);
+  }
+
+  /* --- Other sections (Your existing rules are good) --- */
+  #home h1 {
+    font-size: 36px;
+  }
+
+  #home .subtitle {
+    font-size: 22px;
+  }
+
+  .card {
+    /* This was width: 100% which is fine, but flex-basis is more modern */
+    flex-basis: 100%;
+  }
+
+  .skill-category {
+    width: 100%;
+  }
+
+  .education-certification-container {
+    flex-direction: column;
+  }
+
+  .education-column,
+  .certification-column {
+    width: 100%;
+    flex-basis: 100%; /* Ensure they stack */
+  }
+}
